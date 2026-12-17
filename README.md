@@ -84,7 +84,7 @@ pip install -r requirements.txt
 ```
 ### **2. Run the App**
 ```bash
-streamlit run app.py
+streamlit run Dashboard.py
 ```
 
 
